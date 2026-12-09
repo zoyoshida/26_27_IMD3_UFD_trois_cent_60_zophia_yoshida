@@ -3,10 +3,16 @@
 @import "layout";
 @import "modules/_cta-button";
 @import "modules/_article-card";
+@import "modules/_article-card-group";
+@import "modules/_homepage-section";
+@import "modules/_tags";
 
 body {
-  padding: 80px;
+  background-color: var(--color-background);
   display: flex;
   flex-direction: column;
-  gap: 24px;
+}
+
+.body-homepage {
+  background-color: var(--color-background-black);
 }

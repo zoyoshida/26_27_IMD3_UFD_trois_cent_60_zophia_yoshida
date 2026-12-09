@@ -22,11 +22,15 @@ video {
   --red: #a30b37;
 
   //Color attributes
+  --color-background-black: var(--black);
   --color-background: var(--white);
   --color-text: var(--black);
+  --color-text-section: var(--white);
   --color-cta-background: var(--red);
   --color-cta-text: var(--black);
   --color-cta-text-hover: var(--white);
+
+  --color-shadow: var(--black);
 
   //padding
   --padding-card-desktop: 4rem 3rem;

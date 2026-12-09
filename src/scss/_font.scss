@@ -6,27 +6,45 @@
   --font-albert: "Albert Sans", sans-serif;
 }
 
-.text-style-h1-mega {
+.text-style-mega {
   font-family: var(--font-bebas);
   font-size: 6rem;
+  line-height: 6rem;
   font-weight: 400;
 }
 
 .text-style-h1 {
   font-family: var(--font-bebas);
   font-size: 4rem;
+  line-height: 4rem;
+  font-weight: 400;
+}
+
+.text-style-h2 {
+  font-family: var(--font-bebas);
+  font-size: 3rem;
+  line-height: 3rem;
+  font-weight: 400;
+}
+
+.text-style-h3 {
+  font-family: var(--font-bebas);
+  font-size: 2.25rem;
+  line-height: 2.25rem;
   font-weight: 400;
 }
 
 .text-style-tags {
   font-family: var(--font-bebas);
   font-size: 1.25rem;
+  line-height: 1.25rem;
   font-weight: 400;
 }
 
 .text-style-button {
   font-family: var(--font-bebas);
   font-size: 1.5rem;
+  line-height: 1.5rem;
   font-weight: 400;
 }
 
@@ -58,9 +76,84 @@
   font-size: 1rem;
 }
 
-// MOBILE VERSION
+.text-decoration-shadow {
+  text-shadow:
+    0.2rem 0.2rem var(--color-background),
+    -0.2rem 0.2rem var(--color-background),
+    0.2rem -0.2rem var(--color-background),
+    -0.2rem -0.2rem var(--color-background),
+    0.2rem 0.2rem 0.6rem var(--color-shadow);
+}
+
+// ---------------------------- MOBILE VERSION ----------------------------
+
 @media (max-width: 900px) {
-  .text-style-paragraph {
+  .text-style-mega {
+    font-family: var(--font-bebas);
+    font-size: 2.5rem;
+    line-height: 2.5rem;
+    font-weight: 400;
+  }
+
+  .text-style-h1 {
+    font-family: var(--font-bebas);
+    font-size: 2.5rem;
+    line-height: 2.5rem;
+    font-weight: 400;
+  }
+
+  .text-style-h2 {
+    font-family: var(--font-bebas);
+    font-size: 2rem;
+    line-height: 2rem;
+    font-weight: 400;
+  }
+
+  .text-style-h3 {
+    font-family: var(--font-bebas);
+    font-size: 1.5rem;
+    line-height: 1.5rem;
+    font-weight: 400;
+  }
+
+  .text-style-tags {
+    font-family: var(--font-bebas);
+    font-size: 0.875rem;
+    font-weight: 400;
+  }
+
+  .text-style-button {
+    font-family: var(--font-bebas);
     font-size: 1rem;
+    line-height: 1rem;
+    font-weight: 400;
+  }
+
+  .text-style-paragraph {
+    font-family: var(--font-albert);
+    font-weight: 400;
+    font-style: normal;
+    font-size: 1rem;
+  }
+
+  .text-style-paragraph-description {
+    font-family: var(--font-albert);
+    font-weight: 300;
+    font-style: italic;
+    font-size: 0.875rem;
+  }
+
+  .text-style-paragraph-emphasis {
+    font-family: var(--font-albert);
+    font-weight: 200;
+    font-style: normal;
+    font-size: 1.25rem;
+  }
+
+  .text-style-caption {
+    font-family: var(--font-albert);
+    font-weight: 300;
+    font-style: normal;
+    font-size: 0.75rem;
   }
 }

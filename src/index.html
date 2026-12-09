@@ -2,31 +2,94 @@
 <html>
   <head>
     <meta charset="utf-8" />
-    <title>eikon parcel starter</title>
+    <title>trois-cent 60</title>
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="homepage d'un site journalistique sur les différents événements culturels locals et international"
+    />
     <link rel="stylesheet" href="scss/main.scss" />
+    <link rel="icon" sizes="32x32" href="favicon-32x32.png" />
+    <link rel="icon" sizes="16x16" href="favicon-16x16.png" />
   </head>
-  <body>
-    <a href="#" class="text-style-paragraph cta-link"> Read more - </a>
-    <h1 class="text-style-h1-mega">Lorem Ipsum</h1>
-    <p class="text-style-h1-mega">Lorem Ipsum</p>
-    <p class="text-style-paragraph">Lorem Ipsum</p>
-    <p class="text-style-paragraph-description">Lorem Ipsum</p>
-    <p class="text-style-paragraph-emphasis">Lorem Ipsum</p>
-    <p class="text-style-caption">Lorem Ipsum</p>
-
+  <body class="body-homepage">
     <include
-      src="component/article-card.html"
+      src="component/homepage-section.html"
       locals='{
-      "author": "Jane Doe",
-      "date": "26 Nov 26",
-      "reading_time": "2 min.",
-      "image": "img/chicken.jpeg",
-      "image_description": "a suspicious chicken",
-      "article_title": "Why did the chicken cross the road",
-      "article_description": "To get to the other side!"
+        "title" : "À la une - 18.11.26"
       }'
     ></include>
+
+    <include
+      src="component/article-card-horizontal.html"
+      locals='{
+      "author": "Murielle Joudet",
+      "date": "18 Nov 2026",
+      "reading_time": "2 min de lecture",
+      "image": "img/article_image_1.png",
+      "image_description": "Screencap du film. Une femme face à un mirroir brisé.",
+      "article_title": "« Everything Everywhere All at Once » : une comédie familiale engloutie dans un blockbuster hypnotique",
+      "article_description": "Le film de Daniel Scheinert et Daniel Kwan additionne jusqu’à l’overdose les recettes du spectacle hollywoodien à succès."
+      }'
+    ></include>
+
+    <include
+      src="component/homepage-section.html"
+      locals='{
+        "title" : "Actualité - 18.11.26"
+      }'
+    ></include>
+
+    <div class="article-card-group">
+      <include
+        src="component/article-card-vertical.html"
+        locals='{
+      "author": "Murielle Joudet",
+      "date": "18 Nov 2026",
+      "reading_time": "2 min de lecture",
+      "image": "img/article_image_1.png",
+      "image_description": "Screencap du film. Une femme face à un mirroir brisé.",
+      "article_title": "« Everything Everywhere All at Once » : une comédie familiale engloutie dans un blockbuster hypnotique",
+      "article_description": "Le film de Daniel Scheinert et Daniel Kwan additionne jusqu’à l’overdose les recettes du spectacle hollywoodien à succès."
+      }'
+      ></include>
+      <include
+        src="component/article-card-vertical.html"
+        locals='{
+      "author": "Murielle Joudet",
+      "date": "18 Nov 2026",
+      "reading_time": "2 min de lecture",
+      "image": "img/article_image_1.png",
+      "image_description": "Screencap du film. Une femme face à un mirroir brisé.",
+      "article_title": "« Everything Everywhere All at Once » : une comédie familiale engloutie dans un blockbuster hypnotique",
+      "article_description": "Le film de Daniel Scheinert et Daniel Kwan additionne jusqu’à l’overdose les recettes du spectacle hollywoodien à succès.Le film de Daniel Scheinert et Daniel Kwan additionne jusqu’à l’overdose les recettes du spectacle hollywoodien à succès.Le film de Daniel Scheinert et Daniel Kwan additionne jusqu’à l’overdose les recettes du spectacle hollywoodien à succès."
+      }'
+      ></include>
+      <include
+        src="component/article-card-vertical.html"
+        locals='{
+      "author": "Murielle Joudet",
+      "date": "18 Nov 2026",
+      "reading_time": "2 min de lecture",
+      "image": "img/article_image_1.png",
+      "image_description": "Screencap du film. Une femme face à un mirroir brisé.",
+      "article_title": "« Everything Everywhere All at Once » : une comédie familiale engloutie dans un blockbuster hypnotique",
+      "article_description": "Le film de Daniel Scheinert et Daniel Kwan additionne jusqu’à l’overdose les recettes du spectacle hollywoodien à succès."
+      }'
+      ></include>
+      <include
+        src="component/article-card-vertical.html"
+        locals='{
+      "author": "Murielle Joudet",
+      "date": "18 Nov 2026",
+      "reading_time": "2 min de lecture",
+      "image": "img/article_image_1.png",
+      "image_description": "Screencap du film. Une femme face à un mirroir brisé.",
+      "article_title": "« Everything Everywhere All at Once » : une comédie familiale engloutie dans un blockbuster hypnotique",
+      "article_description": "Le film de Daniel Scheinert et Daniel Kwan additionne jusqu’à l’overdose les recettes du spectacle hollywoodien à succès."
+      }'
+      ></include>
+    </div>
 
     <script src="js/main.js" type="module"></script>
   </body>

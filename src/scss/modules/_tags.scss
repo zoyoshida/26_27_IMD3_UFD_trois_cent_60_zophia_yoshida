@@ -1,0 +1,30 @@
+.article-tags {
+  display: flex;
+  gap: 0.25rem;
+}
+
+.tags-filled,
+.tags-unfilled {
+  display: flex;
+  flex-direction: column;
+  padding: 0.25rem 0.5rem;
+  border-radius: var(--border-radius);
+  border: solid 0.1rem var(--red);
+}
+
+.tags-filled {
+  color: var(--white);
+  background-color: var(--red);
+  &:hover {
+    color: var(--red);
+    background-color: var(--white);
+  }
+}
+
+.tags-unfilled {
+  color: var(--red);
+  &:hover {
+    color: var(--white);
+    background-color: var(--red);
+  }
+}
